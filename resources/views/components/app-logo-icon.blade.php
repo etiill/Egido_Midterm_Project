@@ -1,0 +1,1 @@
+<img src="{{ asset('images/logo.jpg') }}" alt="logo" class="h-10 w-10 rounded-full object-cover">
